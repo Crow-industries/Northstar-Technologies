@@ -269,4 +269,116 @@
     }
 
 }
+```css
+/* ================================
+   DIVISIONS PAGE
+================================ */
 
+.division-intro {
+    padding: 85px 0 55px;
+    max-width: 900px;
+}
+
+.division-intro h2 {
+    font-size: 2.4rem;
+    margin: 15px 0 20px;
+    color: var(--navy, #14263D);
+}
+
+.division-intro p:not(.eyebrow) {
+    color: #657386;
+    line-height: 1.8;
+    font-size: 1.05rem;
+}
+
+.division-detail {
+    padding: 75px 0;
+    background: #ffffff;
+    border-top: 1px solid #e4e9ee;
+}
+
+.division-detail.alternate {
+    background: #f2f5f8;
+}
+
+.division-detail-grid {
+    display: grid;
+    grid-template-columns: 140px 1fr;
+    gap: 35px;
+    align-items: start;
+}
+
+.division-number {
+    font-size: 5rem;
+    font-weight: 700;
+    color: #c5ced6;
+    line-height: 1;
+    border-right: 3px solid #527ea9;
+    padding-right: 25px;
+}
+
+.division-detail h2 {
+    font-size: 2.3rem;
+    color: #14263d;
+    margin: 12px 0 20px;
+}
+
+.division-detail p:not(.eyebrow) {
+    max-width: 780px;
+    color: #657386;
+    line-height: 1.8;
+    font-size: 1.02rem;
+}
+
+.division-detail ul {
+    margin-top: 25px;
+    padding-left: 22px;
+    color: #42546a;
+    line-height: 2;
+}
+
+.division-closing {
+    padding: 90px 0;
+    text-align: center;
+    background: #14263d;
+    color: #ffffff;
+}
+
+.division-closing h2 {
+    font-size: 2.4rem;
+    margin: 15px 0;
+}
+
+.division-closing p:not(.eyebrow) {
+    max-width: 750px;
+    margin: 0 auto 30px;
+    line-height: 1.8;
+    color: #c5ced6;
+}
+
+.division-closing .eyebrow {
+    color: #8eafce;
+}
+
+/* Mobile layout */
+
+@media (max-width: 700px) {
+    .division-detail-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .division-number {
+        font-size: 3.5rem;
+        border-right: none;
+        border-bottom: 3px solid #527ea9;
+        padding: 0 0 12px;
+        width: fit-content;
+    }
+
+    .division-detail h2,
+    .division-intro h2 {
+        font-size: 1.9rem;
+    }
+}
+```
